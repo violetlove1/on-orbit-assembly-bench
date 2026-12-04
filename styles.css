@@ -68,8 +68,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -.04em
 .choice-label small { color: #becddd; font-size: .84rem; }
 
 /* 3. 工作项目录。每个条目保留论文页入口与独立研究图像。 */
-.catalog { padding-block: .75rem clamp(2.6rem,5vw,4.6rem); }
-.gallery { margin-bottom: clamp(2.6rem,5vw,4.6rem); }
+.catalog { padding-block: clamp(2.6rem,5vw,4.6rem); }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-bottom: .9rem; border-bottom: 1px solid #acb9c9; margin-bottom: 1.4rem; }
 .section-head h2 { font-size: clamp(2rem,3.5vw,3.1rem); }
 .count { color: var(--muted); font-size: .9rem; }
