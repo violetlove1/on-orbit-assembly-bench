@@ -45,7 +45,7 @@ Le Zhang, Junhui Liu, Hanlin Dong, Zhiqiang Ma, Panfeng Huang · 2026
 
 ## 首个工作项的内容来源
 
-*Behavior-aware Hybrid Planning and Control Method for Space Robot-Structure Systems with Vibration Suppression* 的题名、署名、研究方法和数值均依据作者提供的 `TAES-Manuscript-2026-03-03` 稿件。摘要为网页简述。工作项卡片使用稿件中的行走序列图 `walking_snapshots.png`。详情图来自稿件的 `fig` 目录。页面呈现论文报告的数值仿真结果。
+*Behavior-aware Hybrid Planning and Control Method for Space Robot-Structure Systems with Vibration Suppression* 的题名、署名、研究方法和数值均依据作者提供的 `TAES-Manuscript-2026-03-03` 稿件。摘要为网页简述。工作项卡片使用作者提供的在轨组装系统示意图 `system-schematic.webp`。详情图来自稿件的 `fig` 目录。页面呈现论文报告的数值仿真结果。
 
 ## 首页素材来源
 
