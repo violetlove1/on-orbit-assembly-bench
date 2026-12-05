@@ -20,7 +20,7 @@ const benchmark = {
       name: bilingual("空间机器人柔性结构对接", "Space robot docking with a flexible structure"),
       kind: bilingual("系统渲染图", "System rendering"),
       poster: "assets/scenes/starfield-assembly.webp",
-      alt: bilingual("星空下，天线平台的桁架末端与另一航天器上的机械臂相对。", "Against a starfield, a spacecraft-mounted arm faces the free end of a truss extending from an antenna platform."),
+      alt: bilingual("星空下，航天器上的机械臂朝向另一平台伸出的桁架末端。", "Against a starfield, a spacecraft-mounted arm faces the tip of a truss extending from another platform."),
       caption: bilingual("航天器上的机械臂朝向柔性桁架的对接端。", "The spacecraft-mounted arm faces the docking interface at the end of the flexible truss.")
     },
     {
@@ -29,14 +29,6 @@ const benchmark = {
       poster: "assets/scenes/truss-crawling-render.webp",
       alt: bilingual("三台黄色三分支机器人分布在交叉桁架上，分别夹持框架构件，下方可见地球弧面。", "Three yellow three-branch robots grasp frame modules at different locations on an intersecting truss above Earth."),
       caption: bilingual("三分支机器人以桁架为支撑，用空闲分支夹持待搬运的框架构件。", "The three-branch robots use the truss for support while a free branch holds a frame module.")
-    },
-    {
-      name: bilingual("空间机器人柔性天线拼接", "Space robot assembly of a flexible reflector antenna"),
-      kind: bilingual("MuJoCo 仿真", "MuJoCo simulation"),
-      poster: "assets/scenes/reflector-assembly-render.webp",
-      video: "assets/scenes/reflector-assembly.mp4",
-      alt: bilingual("柔性天线拼接场景示意图，白色分瓣反射面下方可见支撑立柱与机械臂。", "Illustration of a segmented white reflector with a support mast and robot arms beneath the dish."),
-      caption: bilingual("机械臂在反射面下方作业，视频展示柔性天线的 MuJoCo 拼接仿真。", "The arms work beneath the reflector. The video shows the flexible antenna assembly simulation in MuJoCo.")
     }
   ],
 

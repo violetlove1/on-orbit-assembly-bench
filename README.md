@@ -53,6 +53,5 @@ Le Zhang, Junhui Liu, Hanlin Dong, Zhiqiang Ma, Panfeng Huang · 2026
 | --- | --- | --- |
 | 空间机器人柔性结构对接 | `mpic_mujoco_local/SD/对地天线/场景星空.10.jpg` | 默认封面，使用原始星空渲染 |
 | 空间机器人柔性结构爬行 | `assets/orbital-assembly.webp` | 以原图中的三分支机器人和交叉桁架为依据，用 ImageGen 参考第一张封面的星空、金属材质和中性光照生成 `assets/scenes/truss-crawling-render.webp` |
-| 空间机器人柔性天线拼接 | `assets/scenes/reflector-assembly.webp`，截自原始 MuJoCo 录像约第 6 秒 | 用 ImageGen 依据分瓣反射面、支撑立柱和机械臂生成 `assets/scenes/reflector-assembly-render.webp` 作为海报，播放器使用原始仿真录像 |
 
-首页场景用于展示中心的研究背景，研究工作项由单独的 `projects` 数组维护。打开首页先加载封面图，切换到视频后可使用播放器查看完整仿真。
+首页场景用于展示中心的研究背景，研究工作项由单独的 `projects` 数组维护。
